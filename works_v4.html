@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Web and mobile apps, built and released.">
+    <title>Projects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/works_v4_styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Made it out of localhost</h1>
+        <a id="header-name" href="index.html">Business card</a>
+    </header>
+    <script>
+    // a new title on every load, never the same one twice in a row
+    {
+      const titles = [
+        'Made it out of localhost',
+        'Works on your machine too',
+        'Side projects that got finished',
+        'Shipped, not just started',
+        'git push, no regrets',
+        'Escaped my hard drive'
+      ];
+      let last;
+      try { last = localStorage.worksTitle; } catch {}
+      const fresh = titles.filter(t => t !== last);
+      const pick = fresh[Math.floor(Math.random() * fresh.length)];
+      try { localStorage.worksTitle = pick; } catch {}
+      document.querySelector('h1').textContent = pick;
+    }
+    </script>
+    <main></main>
+
+    <script src="config.js"></script>
+    <script src="js/render-card.js"></script>
+    <script src="js/works_v4.js"></script>
+</body>
+
+</html>

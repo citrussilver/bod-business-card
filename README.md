@@ -8,8 +8,16 @@ Design-to-code practice for the [Bigs On Dev Business Card](https://bigsondev.co
 |------|-------------|
 | `index.html` | Business card landing page |
 | `works.html` | Original works slider (code background + wave) |
-| `works_v2.html` | Earlier carousel experiment |
-| `works_v3.html` | Current works carousel — Bread Byte–inspired split layout |
+| `works_v3.html` | Earlier works carousel — Bread Byte–inspired split layout |
+| `works_v4.html` | Current works page — expanding colour panels |
+
+## works_v4 panels
+
+One full-height panel per project; click a name (or use ← →) to open it. Panels stack at 900px wide and below.
+
+- **Projects:** edit the `projects` list in `js/works_v4.js`. Panel widths adjust to the number of projects.
+- **Page titles:** edit the `titles` list in `works_v4.html`. One is picked at random on each load.
+- **Sizing:** uses container units (`cqw`, `cqh`), so the layout follows the space available.
 
 ## works_v3 carousel
 
