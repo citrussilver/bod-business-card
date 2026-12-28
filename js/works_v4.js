@@ -12,10 +12,10 @@ const main = document.querySelector('main');
 main.style.setProperty('--closed', projects.length - 1); // panel widths follow the number of projects
 main.innerHTML = projects.map((p,i) => `<section class="p" style="--b:${p.b};--f:${p.f};--pos:${p.pos}">
   <button class="tab" aria-controls="b${i}"><span>${p.name}</span></button>
-  <div class="body" id="b${i}">
+  <div class="body" id="b${i}"><div class="inner">
     <a class="shot${p.phones ? ' phones' : ''}" href="${p.url}" target="_blank" rel="noopener" tabindex="-1">${(p.phones || [p.img]).map(src => `<img src="${src}" alt="Screenshot of ${p.name}">`).join('')}</a>
     <div class="txt"><h2>${p.name}</h2><div><p>${p.desc}</p><p class="stack">${p.stack}</p></div><a class="go" href="${p.url}" target="_blank" rel="noopener">${p.cta || 'Open project'}</a></div>
-  </div></section>`).join('');
+  </div></div></section>`).join('');
 const panels = [...main.children];
 let now = 0;
 function openPanel(i){
